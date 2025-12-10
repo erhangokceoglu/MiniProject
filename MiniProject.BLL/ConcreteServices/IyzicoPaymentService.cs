@@ -1,9 +1,8 @@
-using System.Globalization;
-using System.Net.Http;
-using System.Net.Http.Json;
-using System.Text.Json;
 using Microsoft.Extensions.Configuration;
 using MiniProject.BLL.AbstractServices;
+using System.Globalization;
+using System.Net.Http.Json;
+using System.Text.Json;
 namespace MiniProject.BLL.ConcreteServices;
 
 public class IyzicoPaymentService : IIyzicoPaymentService

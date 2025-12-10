@@ -18,10 +18,7 @@ public static class ServiceCollectionExtension
 
     public static IServiceCollection AddCustomServices(this IServiceCollection services, IConfiguration configuration)
     {
-        // Unit of Work / repositories
         services.AddScoped<IUnitOfWork, UnitOfWork>();
-
-        // BLL services
         services.AddScoped<IAuthService, AuthService>();
         services.AddSingleton<ITokenService, JwtTokenService>();
         services.AddScoped<ICourseService, CourseService>();

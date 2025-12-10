@@ -15,8 +15,8 @@ public static class SeedData
                 new User
                 {
                     Id = Guid.NewGuid(),
-                    Username = "alice",
-                    Email = "alice@example.com",
+                    Username = "mustafa",
+                    Email = "mustafa@example.com",
                     PasswordHash = HashPassword("password123"),
                     Role = Role.User,
                     CreatedDate = DateTime.UtcNow,
@@ -25,8 +25,8 @@ public static class SeedData
                 new User
                 {
                     Id = Guid.NewGuid(),
-                    Username = "bob",
-                    Email = "bob@example.com",
+                    Username = "berkay",
+                    Email = "berkay@example.com",
                     PasswordHash = HashPassword("password123"),
                     Role = Role.Instructor,
                     CreatedDate = DateTime.UtcNow,
@@ -35,8 +35,8 @@ public static class SeedData
                 new User
                 {
                     Id = Guid.NewGuid(),
-                    Username = "carol",
-                    Email = "carol@example.com",
+                    Username = "erhan",
+                    Email = "erhan@example.com",
                     PasswordHash = HashPassword("password123"),
                     Role = Role.Admin,
                     CreatedDate = DateTime.UtcNow,
@@ -55,9 +55,9 @@ public static class SeedData
                 new Course
                 {
                     Id = Guid.NewGuid(),
-                    Title = "C# Modern Practices",
-                    Description = "C# 12 and .NET 8 ile modern uygulama geliştirme.",
-                    Instructor = "bob",
+                    Title = "kurs 1",
+                    Description = "",
+                    Instructor = "berkay",
                     Price = 49.99m,
                     CreatedDate = DateTime.UtcNow,
                     IsActive = true
@@ -65,9 +65,9 @@ public static class SeedData
                 new Course
                 {
                     Id = Guid.NewGuid(),
-                    Title = "Entity Framework Core - Practical",
-                    Description = "EF Core ile veri erişim pratikleri.",
-                    Instructor = "bob",
+                    Title = "kurs 2",
+                    Description = "",
+                    Instructor = "berkay",
                     Price = 39.99m,
                     CreatedDate = DateTime.UtcNow,
                     IsActive = true
@@ -75,9 +75,9 @@ public static class SeedData
                 new Course
                 {
                     Id = Guid.NewGuid(),
-                    Title = "ASP.NET Core API Development",
-                    Description = "RESTful API tasarımı ve uygulaması.",
-                    Instructor = "bob",
+                    Title = "kurs 3",
+                    Description = "",
+                    Instructor = "berkay",
                     Price = 59.99m,
                     CreatedDate = DateTime.UtcNow,
                     IsActive = true
